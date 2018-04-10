@@ -24,3 +24,5 @@ It takes above 3 seconds before the site becomes functional. This is in large du
 * site style: 750 ms
 
 ### Images
+* Gather all icons in a sprite to avoid multiple server requests
+* Use newer image types as JPEG 2000 or JPEG XR which has better compression than PNG or JPEG.
