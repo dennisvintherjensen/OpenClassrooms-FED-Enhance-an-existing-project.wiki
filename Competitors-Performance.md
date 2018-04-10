@@ -1,0 +1,2 @@
+# Test conditions
+Network throttling has for all tests been set to match a fast 3G connection (~6Mbit/s). This is to ensure that the performance is measured against a realistic experience - which is that a large percentage of users have below average network speeds.
