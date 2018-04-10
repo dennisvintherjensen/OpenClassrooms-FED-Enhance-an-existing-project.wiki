@@ -13,3 +13,7 @@ It takes above 3 seconds before the site becomes functional. This is in large du
 * show_ads.js: 200 ms TTFB / 200 ms load
 * widgets.js (twitter): 200 ms TTFB / 350 ms load
 * all.js (facebook): 200 ms TTFB / 500 ms load
+**Move render blocking styles (styles included in head) to end of body and keep only critical style in head**
+* Google font: 600 ms
+* jquery-ui: 700 ms
+* site style: 750 ms
