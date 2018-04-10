@@ -1,1 +1,1 @@
-[Competitor: Network](CompetitorPerformance:Network)
+[CompetitorPerformance:Network]
