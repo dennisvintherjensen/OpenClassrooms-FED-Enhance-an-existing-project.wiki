@@ -12,7 +12,7 @@ It takes above 3 seconds before the site becomes functional. This is in large du
 ## Possible improvements
 
 ### Scripts
-**Move render blocking scripts (external scripts mid-body) to end of body**
+#### Move render blocking scripts (external scripts mid-body) to end of body
 * show_ads.js: 200 ms TTFB / 200 ms load
 * widgets.js (twitter): 200 ms TTFB / 350 ms load
 * all.js (facebook): 200 ms TTFB / 500 ms load
