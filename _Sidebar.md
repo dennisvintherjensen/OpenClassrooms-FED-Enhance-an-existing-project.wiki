@@ -1,4 +1,4 @@
-Performance
-* Competitor: network
-* Competitor: Runtime
-* Competitor: Misc
+**Performance**
+* [Competitor: Network](CompetitorNetwork)
+* [Competitor: Runtime](CompetitorRuntime)
+* [Competitor: Misc](CompetitorMisc)
