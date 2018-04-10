@@ -1,1 +1,1 @@
-* [Competitors Performance]
+* [CompetitorsPerformance]
