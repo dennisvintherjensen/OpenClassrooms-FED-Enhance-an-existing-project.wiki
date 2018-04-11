@@ -18,21 +18,27 @@ It takes above 3 seconds before the site is completely loaded. This is in large 
 ## Possible improvements
 ### General resources
 * Change to HTTP2 which will allow for more open connections per domain (simultaneous downloads).
-_In case the icons are joined into a sprite, then this improvement becomes less urgent._
+  * HTTP2 also allows for pushing additional resources to the client on initial connection - removing the need for the browser to send additional requests for these (will save time on lookup, TTFB, etc for connections).
 
 ### Scripts
-#### Move render blocking scripts (external scripts mid-body) to end of body
-Use preload to load them early if needed
+#### Move render blocking scripts (scripts mid-body) to end of body or add the defer property to them. These are ads and like buttons for social medias.
 * show_ads.js: 200 ms TTFB / 200 ms load
 * widgets.js (twitter): 200 ms TTFB / 350 ms load
 * all.js (facebook): 200 ms TTFB / 500 ms load
-#### 
+
+#### Bundle JavaScript files that is controlled by todolistme.net
+After bundling, the file may be fetched as early as possible by preloading it using a link tag - this is code needed to actually use the todo list on the site.
+* lists.js: 200 ms TTFB / 200 ms load
+* lib.js: 200 ms TTFB / 40 ms load
+* javascript_e.js: 200 ms TTFB / 250 ms load
 
 ### Styles
 #### Move render blocking styles (styles included in head) to end of body and keep only critical style in head
 * Google font: 600 ms
 * jquery-ui: 700 ms
 * site style: 750 ms
+#### Preload fonts so that we do not have to wait until the CSS is parsed before fetching them
+* <link rel="preload" href="font.woff2" as="font" type="font/woff2" crossorigin...
 
 ### Images
 * Gather all icons in a sprite to avoid multiple server requests
