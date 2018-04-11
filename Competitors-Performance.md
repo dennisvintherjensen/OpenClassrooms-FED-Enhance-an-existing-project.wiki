@@ -31,6 +31,6 @@ In case the icons are joined into a sprite, then this improvement becomes less u
 
 ### Images
 * Gather all icons in a sprite to avoid multiple server requests
-[[https://github.com/dennisvintherjensen/Screenshots/blob/Developer-Tools-todolistme.net.png|alt=Developer Tools todolistme.net]]
-![Developer Tools todolistme.net](https://github.com/dennisvintherjensen/Screenshots/blob/Developer-Tools-todolistme.net.png)
+[[https://github.com/dennisvintherjensen/Screenshots/blob/master/Developer-Tools-todolistme.net.png|alt=Developer Tools todolistme.net]]
+![Developer Tools todolistme.net](https://github.com/dennisvintherjensen/Screenshots/blob/master/Developer-Tools-todolistme.net.png)
 * Use newer image types as JPEG 2000 or JPEG XR which has better compression than PNG or JPEG.
