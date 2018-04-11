@@ -8,7 +8,7 @@ This is where we test how fast the site loads which includes loading all the res
 ## Loading
 It takes above 3 seconds before the site is completely loaded. This is in large due to the following points:
 * DOM Content (content of the root document) loaded in 1.58 s
- * Entire load (above including resources requested by scripts) is done in 3.10 s
+  * Entire load (above including resources requested by scripts) is done in 3.10 s
 * Content downloaded is 1.2 MB
 
 ## Possible improvements
