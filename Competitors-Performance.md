@@ -38,7 +38,7 @@ After bundling, the file may be fetched as early as possible by preloading it us
 * jquery-ui: 700 ms
 * site style: 750 ms
 #### Preload fonts so that we do not have to wait until the CSS is parsed before fetching them
-* <link rel="preload" href="font.woff2" as="font" type="font/woff2" crossorigin...
+* using a link tag
 
 ### Images
 * Gather all icons in a sprite to avoid multiple server requests
