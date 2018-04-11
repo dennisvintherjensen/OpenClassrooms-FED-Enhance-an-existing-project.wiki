@@ -18,7 +18,7 @@ It takes above 3 seconds before the site is completely loaded. This is in large 
 ## Possible improvements
 ### General resources
 * Change to HTTP2 which will allow for more open connections per domain (simultaneous downloads).
-In case the icons are joined into a sprite, then this improvement becomes less urgent.
+_In case the icons are joined into a sprite, then this improvement becomes less urgent._
 ### Scripts
 #### Move render blocking scripts (external scripts mid-body) to end of body
 * show_ads.js: 200 ms TTFB / 200 ms load
