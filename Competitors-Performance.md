@@ -7,7 +7,6 @@ This is where we test how fast the site loads which includes loading all the res
 
 ## Loading
 It takes above 3 seconds before the site becomes functional. This is in large due to the following points:
-* The TTFB (Time to First Byte) for the root document is above 500 ms
 * DOM Content (content of the root document) loaded in 1.58 s
 * Entire load (above including resources requested by scripts) is done in 3.10 s
 * Content downloaded is 1.2 MB
