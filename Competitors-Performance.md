@@ -31,5 +31,6 @@ In case the icons are joined into a sprite, then this improvement becomes less u
 
 ### Images
 * Gather all icons in a sprite to avoid multiple server requests
-![Developer Tools todolistme.net](Screenshots/Developer-Tools-todolistme.net.png)
+[[https://github.com/username/repository/blob/master/img/octocat.png|alt=octocat]]
+![Developer Tools todolistme.net](https://github.com/dennisvintherjensen/Screenshots/Developer-Tools-todolistme.net.png)
 * Use newer image types as JPEG 2000 or JPEG XR which has better compression than PNG or JPEG.
