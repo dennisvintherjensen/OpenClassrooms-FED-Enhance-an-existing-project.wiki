@@ -33,7 +33,7 @@ It takes 6 seconds before the site is functional. This is in large due to the fo
 
 **Total download is 1.2 MB**
 
-## Possible improvements
+## Possible optimizations
 ### General resources
 
 * Change todolistme.net to HTTP2 which will allow for more open connections per domain (simultaneous downloads).
