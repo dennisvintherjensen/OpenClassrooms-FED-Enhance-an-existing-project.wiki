@@ -8,9 +8,13 @@ This is where we test how fast the site loads which includes loading all the res
 ## Loading
 It takes above 3 seconds before the site is completely loaded. This is in large due to the following
 
-**DOM Content (content of the root document) loaded in 1.58 s**
-* Many small resources being downloaded individually
+**DOM Content (content of the root document)**
+Loads in 1.58 s
+* Many resources being downloaded individually
+  * 13 seperate png images
+  * 8 JavaScripts
 * Many resources being downloaded from same domain
+  * All 13 images are being downloaded from todolime.net
 * Render blocking resources being downloaded in head/body
 
 **Entire load (above including resources requested by scripts) is done in 3.10 s**
