@@ -80,5 +80,4 @@ Preload example: `<link rel="preload" href="font.woff2" as="font" type="font/wof
 ### Images
 
 * Gather all icons in a sprite to avoid multiple server requests
-![Developer Tools todolistme.net](https://github.com/dennisvintherjensen/Screenshots/blob/master/Developer-Tools-todolistme.net.png)
 * Use newer image types as JPEG 2000 or JPEG XR which has better compression than PNG or JPEG.
