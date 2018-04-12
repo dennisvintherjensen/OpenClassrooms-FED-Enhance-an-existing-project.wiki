@@ -10,17 +10,22 @@ It takes above 3 seconds before the site is completely loaded. This is in large 
 
 **DOM Content (content of the root document)**
 Loads in 1.58 s
-* Many resources being downloaded individually
-  * 13 seperate png images
-  * 8 JavaScripts
+* Many resources being downloaded
+  * 28 images
+  * 29 JavaScripts
+  * 3 stylesheets
+  * 21 HTML files
 * Many resources being downloaded from same domain
-  * All 13 images are being downloaded from todolime.net
+  * 22 images are being downloaded from todolistme.net
 * Render blocking resources being downloaded in head/body
+  * Stylesheets in head
+  * JavaScripts in body (before end)
 
 **Entire load (above including resources requested by scripts) is done in 3.10 s**
-* Dependency on social media sourced code
+* JavaScripts for social media actions pulls in further JavaScript code.
 
 **Content downloaded is 1.2 MB**
+* Images 
 
 ## Possible improvements
 ### General resources
