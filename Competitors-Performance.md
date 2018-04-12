@@ -6,29 +6,27 @@ This is where we test how fast the site loads which includes loading all the res
 2. Cache has been disabled to best reflect what a user will experience when visiting the site on first visit.
 
 ## Loading
-It takes 6 seconds before the site is completely loaded. This is in large due to the following
+It takes 6 seconds before the site is functional. This is in large due to the following
 
 **DOM Content (content of the root document)**
-Loads in 2.14 s
 * Many resources being downloaded
   * 12 images
   * 8 JavaScripts
   * 3 stylesheets
-  * 21 HTML files
 * Many resources being downloaded from same domain
   * 12 images are being downloaded from todolistme.net
 * Render and parsing blocking resources being downloaded in head/body
   * Stylesheets in head
   * JavaScripts in body (before end)
 
-**Entire load (above including resources requested by scripts) is done in 6.8 s**
-* JavaScripts for social media actions pulls in further JavaScript code.
-  * Google ads
-    * sdf
-  * Google analytics
-  * Google+
-  * Facebook
-  * Twitter
+**Additional resources included by JavaScripts and stylesheets**
+* JavaScript: 20
+  * Google ads, analytics, and +: 19
+  * Twitter: 1
+* Images: 10
+  * jquery: 3
+  * Google ads, analytics, and +: 4
+  * Facebook: 3
 
 **Content downloaded is 1.2 MB**
 * Images 
