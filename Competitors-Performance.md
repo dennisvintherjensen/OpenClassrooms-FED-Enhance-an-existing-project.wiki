@@ -50,7 +50,14 @@ These are ads and like buttons for social medias and should be moved to the end 
 * widgets.js (twitter)
 * all.js (facebook)
 
+#### Avoid using document.write
+
+This is being used by show_ads.js from Google (which is ironic, because Google is also advocating not doing this).
+
+It may cause a long time spent parsing the HTML, because it changes dynamically.
+
 #### Use only minified scripts
+
 jquery-ui is included as a non-minified version.
 
 #### Bundle JavaScript files that are controlled by todolistme.net
