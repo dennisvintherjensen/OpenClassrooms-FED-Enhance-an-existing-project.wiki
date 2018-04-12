@@ -50,6 +50,9 @@ These are ads and like buttons for social medias and should be moved to the end 
 * widgets.js (twitter)
 * all.js (facebook)
 
+#### Use only minified scripts
+jquery-ui is included as a non-minified version.
+
 #### Bundle JavaScript files that are controlled by todolistme.net
 
 After bundling, the file may be fetched as early as possible by preloading it using a link tag - this is code needed to actually use the todo list on the site.
@@ -81,3 +84,7 @@ Preload example: `<link rel="preload" href="font.woff2" as="font" type="font/wof
 
 * Gather all icons in a sprite to avoid multiple server requests
 * Use newer image types as JPEG 2000 or JPEG XR which has better compression than PNG or JPEG.
+
+# Runtime Performance
+This is where we test how fast the site responds when being used.
+
