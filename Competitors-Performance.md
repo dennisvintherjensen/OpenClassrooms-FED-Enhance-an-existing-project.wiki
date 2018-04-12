@@ -26,15 +26,15 @@ It takes above 3 seconds before the site is completely loaded. This is in large 
 * widgets.js (twitter): 200 ms TTFB / 350 ms load
 * all.js (facebook): 200 ms TTFB / 500 ms load
 
-#### Bundle JavaScript files that is controlled by todolistme.net
+#### Bundle JavaScript files that are controlled by todolistme.net
 After bundling, the file may be fetched as early as possible by preloading it using a link tag - this is code needed to actually use the todo list on the site.
 * lists.js: 200 ms TTFB / 200 ms load
 * lib.js: 200 ms TTFB / 40 ms load
 * javascript_e.js: 200 ms TTFB / 250 ms load
-<link rel="preload" as="script" href="http://platform.twitter.com/widgets.js" />
+<link rel="preload" as="script" href="app.js" onload="launch()" />
 
 ### Styles
-#### Keep only critical style inline in head and fetch the rest using preload
+#### Keep only critical style inline in head and fetch the rest using preload.
 * Google font: 600 ms
 * jquery-ui: 700 ms
 * site style: 750 ms
