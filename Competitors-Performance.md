@@ -6,13 +6,16 @@ This is where we test how fast the site loads which includes loading all the res
 2. Cache has been disabled to best reflect what a user will experience when visiting the site on first visit.
 
 ## Loading
-It takes above 3 seconds before the site is completely loaded. This is in large due to the following points:
+It takes above 3 seconds before the site is completely loaded. This is in large due to the following
+
 **DOM Content (content of the root document) loaded in 1.58 s**
 * Many small resources being downloaded individually
 * Many resources being downloaded from same domain
 * Render blocking resources being downloaded in head/body
+
 **Entire load (above including resources requested by scripts) is done in 3.10 s**
 * Dependency on social media sourced code
+
 **Content downloaded is 1.2 MB**
 
 ## Possible improvements
