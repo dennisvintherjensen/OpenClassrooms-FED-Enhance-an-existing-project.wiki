@@ -31,14 +31,17 @@ After bundling, the file may be fetched as early as possible by preloading it us
 * lists.js: 200 ms TTFB / 200 ms load
 * lib.js: 200 ms TTFB / 40 ms load
 * javascript_e.js: 200 ms TTFB / 250 ms load
+<link rel="preload" as="script" href="http://platform.twitter.com/widgets.js" />
 
 ### Styles
-#### Move render blocking styles (styles included in head) to end of body and keep only critical style in head
+#### Keep only critical style inline in head and fetch the rest using preload
 * Google font: 600 ms
 * jquery-ui: 700 ms
 * site style: 750 ms
+Preload example: `<link rel="preload" href="style.css" as="style" onload="this.rel='stylesheet'">`
 #### Preload fonts so that we do not have to wait until the CSS is parsed before fetching them
-* using a link tag
+Fonts will not be fetched until the CSS has been parsed. If preloaded, we ensure they are ready when the CSS has been parsed.
+Preload example: `<link rel="preload" href="font.woff2" as="font" type="font/woff2" crossorigin>`
 
 ### Images
 * Gather all icons in a sprite to avoid multiple server requests
