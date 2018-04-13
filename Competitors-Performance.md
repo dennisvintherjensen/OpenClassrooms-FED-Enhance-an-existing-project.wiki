@@ -95,3 +95,7 @@ Preload example: `<link rel="preload" href="font.woff2" as="font" type="font/wof
 # Runtime Performance
 This is where we test how fast the site responds when being used.
 
+Besides a quite long running handler for the load event (86 ms) the rest of the application is very responsive.
+
+* No significant framedrops
+* No visible jank
