@@ -62,6 +62,8 @@ jquery-ui is included as a non-minified version.
 
 #### Bundle JavaScript files that are controlled by todolistme.net
 
+This will avoid multiple server requests.
+
 After bundling, the file may be fetched as early as possible by preloading it using a link tag - this is code needed to actually use the todo list on the site.
 
 * lists.js
