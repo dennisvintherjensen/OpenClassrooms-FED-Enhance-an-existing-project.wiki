@@ -19,6 +19,8 @@ Once the task has been added to the list, it may be marked as "done" by clicking
 
 Below the list of tasks a filter section is located. This allows for filtering by tasks still to do and tasks that has been done. In this area a button to clear all completed tasks is also located.
 
+# Where to go from here
+
 That's it for the main functionality. If you are looking for more detailed steps, please check out the [Instructions for Use](Instructions for Use) page.
 
 If you are looking for technical documentation for this app, please have a look at the [Technical Documentation](Technical Documentation) page.
