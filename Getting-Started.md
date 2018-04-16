@@ -9,15 +9,15 @@ The to-do list app is an application that allows you to keep track of tasks that
 * filtering tasks by status
 * clearing completed tasks
 
-It is available in browsers on computers, tablets, and phones.
+It is available in modern browsers on computers, tablets, and phones.
 
 # How to get started
 
-Navigate to the site hosting the to-do list app using your favorite modern browser. You will see a field titled "What needs to be done", in which you may enter the title of a task. After entering the task, you may add it to the list by hitting enter.
+Navigate to the site hosting the to-do list app using your favorite modern browser. You will see a field titled "What needs to be done". Use this field to enter the title of a task and hit Enter to add it to the list of tasks.
 
-Once the task has been added to the list, it may be marked as "done" by clicking the checkbox to the left of the title. It is also possible to edit the task by double clicking it.
+Once the task has been added to the list, you may mark it as "completed" by clicking the checkbox to the left of the title. It is also possible to edit the task by double clicking it.
 
-Below the list of tasks a filter section is located. This allows for filtering by tasks still to do and tasks that has been done. In this area a button to clear all completed tasks is also located.
+Below the list of tasks a filter section is located. This allows you to filter the displayed tasks by completed, active, or all tasks. In this area a button to clear all completed tasks is also located.
 
 # Where to go from here
 
