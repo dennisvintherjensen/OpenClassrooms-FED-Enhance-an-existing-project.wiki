@@ -15,6 +15,10 @@ It is available in browsers on computers, tablets, and phones.
 
 Navigate to the site hosting the to-do list app using your favorite modern browser. You will see a field titled "What needs to be done", in which you may enter the title of a task. After entering the task, you may add it to the list by hitting enter.
 
-Once the task has been added to the list, it may be marked as "done" by clicking the checkbox to the left of the title.
+Once the task has been added to the list, it may be marked as "done" by clicking the checkbox to the left of the title. It is also possible to edit the task by double clicking it.
 
-In order to improve the overview of tasks still to do and tasks 
+Below the list of tasks a filter section is located. This allows for filtering by tasks still to do and tasks that has been done. In this area a button to clear all completed tasks is also located.
+
+That's it for the main functionality. If you are looking for more detailed steps, please check out the [Instructions for Use](Instructions for Use) page.
+
+If you are looking for technical documentation for this app, please have a look at the [Technical Documentation](Technical Documentation) page.
