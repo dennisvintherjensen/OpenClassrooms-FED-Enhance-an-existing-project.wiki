@@ -23,7 +23,7 @@ The link referred to below, is not visible if no tasks has been marked as comple
 2. Edit the title and press Enter or simply click outside the input field to save.
 
 # Displaying all, completed, or active tasks
-1. Choose a filter in the filter section (located at the bottom of the list) to filter the tasks being displayed.
+1. Choose a filter in the filter section (located at the bottom of the list) to filter the tasks being displayed. Possible values are:
 * "All": Displays all tasks - completed and active
 * "Active": Displays only active tasks
 * "Completed": Displays only completed tasks
