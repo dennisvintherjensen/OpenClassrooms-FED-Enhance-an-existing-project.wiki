@@ -22,5 +22,3 @@ Below the list of tasks a filter section is located. This allows you to filter t
 # Where to go from here
 
 That's it for the main functionality. If you are looking for more detailed steps, please check out the [Instructions for Use](Instructions-for-Use) page.
-
-If you are looking for technical documentation for this app, please have a look at the [Technical Documentation](Technical-Documentation) page.
