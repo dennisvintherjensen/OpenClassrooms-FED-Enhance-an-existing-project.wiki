@@ -1,5 +1,6 @@
 * [Getting Started](Getting-Started)
 * [Instructions for Use](Instructions-for-Use)
 * [Installing](Installing)
+* [System Documentation](System-Documentation)
 * [Diagrams](Diagrams)
 * [Competitors Performance](Competitors-Performance)
