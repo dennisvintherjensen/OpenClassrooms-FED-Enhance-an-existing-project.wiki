@@ -42,3 +42,15 @@ Parameters
 
 * {number} id The ID of the model to remove
 * {function} callback The callback to fire when the removal is complete.
+
+**removeAll(callback)**: WARNING: Will remove ALL data from storage.
+
+Parameters
+
+* {function} callback The callback to fire when the storage is wiped.
+
+**getCount(callback)**: Returns a count of all todos
+
+Parameters
+
+* {function} callback The callback to fire when the storage is wiped.
