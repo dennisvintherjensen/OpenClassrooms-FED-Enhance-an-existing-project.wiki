@@ -4,7 +4,7 @@ Handles data for the application - create, read, update, and delete operations.
 
 # Properties
 
-* **storage**: An instance of the storage class
+* **storage**: Instance of the client side storage class
 
 # Constructor
 
@@ -12,7 +12,7 @@ Handles data for the application - create, read, update, and delete operations.
 
 Parameters
 
-* **{object} storage**: An instance of the client side storage class
+* **{object} storage**: Instance of the client side storage class
 
 # Methods
 
