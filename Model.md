@@ -5,7 +5,10 @@ Handles data for the application - create, read, update, and delete operations.
 ## Constructor
 
 * **Model(storage)**: Creates a new Model instance and hooks up the storage
-  * @param {object} storage A reference to the client side storage class
+
+**Parameters**
+
+* {object} storage A reference to the client side storage class
 
 ## Properties
 
