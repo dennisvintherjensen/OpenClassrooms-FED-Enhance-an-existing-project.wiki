@@ -4,7 +4,7 @@ Handles data for the application - create, read, update, and delete operations.
 
 # Properties
 
-* **storage**: Reference to a storage class instance 
+* **storage**: An instance of the storage class
 
 # Constructor
 
