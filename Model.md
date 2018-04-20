@@ -2,11 +2,11 @@
 
 Handles data for the application - create, read, update, and delete operations.
 
-## Properties
+# Properties
 
 * **storage**: Reference to the storage class instance 
 
-## Constructor
+# Constructor
 
 **Model(storage)**: Creates a new Model instance and hooks up the storage
 
@@ -14,7 +14,7 @@ Parameters
 
 * **{object} storage**: An instance of the client side storage class
 
-## Methods
+# Methods
 
 **create(title, callback)**: Creates a new to-do model
 
