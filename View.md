@@ -72,8 +72,8 @@ Parameters
 
 Parameters
 
-* **`{integer} id**`: The id of the task
-* **`{string} title**`: The title of the task
+* **`{integer} id`**: The id of the task
+* **`{string} title`**: The title of the task
 
 ***
 
