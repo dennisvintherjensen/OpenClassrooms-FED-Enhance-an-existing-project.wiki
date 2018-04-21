@@ -4,16 +4,16 @@ Presents the data and enables users to modify it - filtering, adding, deleting, 
 
 # Properties
 
-* **`template`**: Instance of the template class
-* **`ENTER_KEY`**: Integer that references the Enter key
-* **`ESCAPE_KEY`**: Integer that references the Escape key
-* **`$todoList`**: Element object
-* **`$todoItemCounter`**: Element object
-* **`$clearCompleted`**: Element object
-* **`$main`**: Element object
-* **`$footer`**: Element object
-* **`$toggleAll`**: Element object
-* **`$newTodo`**: Element object
+* `template`: Instance of the template class
+* `ENTER_KEY`: Integer that references the Enter key
+* `ESCAPE_KEY`: Integer that references the Escape key
+* `$todoList`: Element object
+* `$todoItemCounter`: Element object
+* `$clearCompleted`: Element object
+* `$main`: Element object
+* `$footer`: Element object
+* `$toggleAll`: Element object
+* `$newTodo`: Element object
 
 # Constructor
 
@@ -21,7 +21,7 @@ Presents the data and enables users to modify it - filtering, adding, deleting, 
 
 Parameters
 
-* **`{object} template`**: Instance of the template class
+* `{object} template`: Instance of the template class
 
 # Methods
 
@@ -29,7 +29,7 @@ Parameters
 
 Parameters
 
-* **`{integer} id`**: Id of the item that should be removed
+* `{integer} id`: Id of the item that should be removed
 
 ***
 
@@ -37,8 +37,8 @@ Parameters
 
 Parameters
 
-* **`{integer} completedCount`**: Amount of completed tasks
-* **`{boolean} visible`**: Whether or not to display the button
+* `{integer} completedCount`: Amount of completed tasks
+* `{boolean} visible`: Whether or not to display the button
 
 ***
 
@@ -46,7 +46,7 @@ Parameters
 
 Parameters
 
-* **`{string} currentPage`**: The current location hash
+* `{string} currentPage`: The current location hash
 
 ***
 
@@ -54,8 +54,8 @@ Parameters
 
 Parameters
 
-* **`{integer} id`**: Id of the task
-* **`{boolean} completed`**: Whether or not the task is completed
+* `{integer} id`: Id of the task
+* `{boolean} completed`: Whether or not the task is completed
 
 ***
 
@@ -63,8 +63,8 @@ Parameters
 
 Parameters
 
-* **`{integer} id`**: The id of the task
-* **`{string} title`**: The title of the task
+* `{integer} id`: The id of the task
+* `{string} title`: The title of the task
 
 ***
 
@@ -72,8 +72,8 @@ Parameters
 
 Parameters
 
-* **`{integer} id`**: The id of the task
-* **`{string} title`**: The title of the task
+* `{integer} id`: The id of the task
+* `{string} title`: The title of the task
 
 ***
 
@@ -81,8 +81,8 @@ Parameters
 
 Parameters
 
-* **`{string} viewCmd`**: Name of the command to run
-* **`{object|string|integer`** Parameters for the command to run
+* `{string} viewCmd`: Name of the command to run
+* `{object|string|integer` Parameters for the command to run
 
 ***
 
@@ -90,11 +90,11 @@ Parameters
 
 Parameters
 
-* **`{Element} element`**: The element from which the id is requested
+* `{Element} element`: The element from which the id is requested
 
 Returns
 
-* **`integer`**: The id of the element provided
+* `integer`: The id of the element provided
 
 ***
 
@@ -102,7 +102,7 @@ Returns
 
 Parameters
 
-* **`{function} handler`**: The function to run when the task has been edited
+* `{function} handler`: The function to run when the task has been edited
 
 ***
 
@@ -110,7 +110,7 @@ Parameters
 
 Parameters
 
-* **`{function} handler`**: The function to run when the task editing has been cancelled
+* `{function} handler`: The function to run when the task editing has been cancelled
 
 ***
 
@@ -118,5 +118,5 @@ Parameters
 
 Paramters
 
-* **`{string} event`**: Name of the event
-* **`{function} handler`**: The function to run when the event occurs
+* `{string} event`: Name of the event
+* `{function} handler`: The function to run when the event occurs
