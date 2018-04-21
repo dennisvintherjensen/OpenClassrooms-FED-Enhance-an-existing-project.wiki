@@ -27,7 +27,7 @@ Parameters
 **`read(query, callback)`**: Finds and returns a model in storage. If no query is given it'll simply return everything. If you pass in a string or number it'll look that up as the ID of the model to find. Lastly, you can pass it an object to match against.
 
 Parameters
-* `{string|number|object}`: A query to match models against
+* `{string|number|object} query`: A query to match models against
 * `{function} [callback]`: The callback to fire after the model is found
 
 ***
@@ -36,9 +36,9 @@ Parameters
 
 Parameters
 
-* `{number}` id: The id of the model to update
-* `{object}` data: The properties to update and their new value
-* `{function}` callback: The callback to fire when the update is complete.
+* `{number} id`: The id of the model to update
+* `{object} data`: The properties to update and their new value
+* `{function} callback`: The callback to fire when the update is complete.
 
 ***
 
@@ -46,8 +46,8 @@ Parameters
 
 Parameters
 
-* `{number}` id: The ID of the model to remove
-* `{function}` callback: The callback to fire when the removal is complete.
+* `{number} id`: The ID of the model to remove
+* `{function} callback`: The callback to fire when the removal is complete.
 
 ***
 
@@ -55,7 +55,7 @@ Parameters
 
 Parameters
 
-* `{function}` callback: The callback to fire when the storage is wiped.
+* `{function} callback`: The callback to fire when the storage is wiped.
 
 ***
 
