@@ -116,7 +116,7 @@ Parameters
 
 **`bind(event, handler)`**: Bind a handler to a view event
 
-Paramters
+Parameters
 
 * `{string} event`: Name of the event
 * `{function} handler`: The function to run when the event occurs
