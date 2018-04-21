@@ -111,6 +111,8 @@ Parameters
 
 * `{boolean|undefined} force`: forces a re-painting of todo items.
 
+***
+
 **`_updateFilterState(currentPage)`**: Simply updates the filter nav's selected states
 
 Parameters
