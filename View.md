@@ -5,8 +5,8 @@ Presents the data and enables users to modify it - filtering, adding, deleting, 
 # Properties
 
 * `template`: Instance of the template class
-* `ENTER_KEY`: Integer that references the Enter key
-* `ESCAPE_KEY`: Integer that references the Escape key
+* `ENTER_KEY`: Number that references the Enter key
+* `ESCAPE_KEY`: Number that references the Escape key
 * `$todoList`: Element object
 * `$todoItemCounter`: Element object
 * `$clearCompleted`: Element object
@@ -29,7 +29,7 @@ Parameters
 
 Parameters
 
-* `{integer} id`: Id of the item that should be removed
+* `{number} id`: Id of the item that should be removed
 
 ***
 
@@ -37,7 +37,7 @@ Parameters
 
 Parameters
 
-* `{integer} completedCount`: Amount of completed tasks
+* `{number} completedCount`: Amount of completed tasks
 * `{boolean} visible`: Whether or not to display the button
 
 ***
@@ -54,7 +54,7 @@ Parameters
 
 Parameters
 
-* `{integer} id`: Id of the task
+* `{number} id`: Id of the task
 * `{boolean} completed`: Whether or not the task is completed
 
 ***
@@ -63,7 +63,7 @@ Parameters
 
 Parameters
 
-* `{integer} id`: The id of the task
+* `{number} id`: The id of the task
 * `{string} title`: The title of the task
 
 ***
@@ -72,7 +72,7 @@ Parameters
 
 Parameters
 
-* `{integer} id`: The id of the task
+* `{number} id`: The id of the task
 * `{string} title`: The title of the task
 
 ***
@@ -82,7 +82,7 @@ Parameters
 Parameters
 
 * `{string} viewCmd`: Name of the command to run
-* `{object|string|integer` Parameters for the command to run
+* `{object|string|number` Parameters for the command to run
 
 ***
 
@@ -94,7 +94,7 @@ Parameters
 
 Returns
 
-* `integer`: The id of the element provided
+* `number`: The id of the element provided
 
 ***
 
