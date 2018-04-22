@@ -2,5 +2,6 @@
 * [Instructions for Use](Instructions-for-Use)
 * [Installing](Installing)
 * [System Documentation](System-Documentation)
+* [Testing](Testing)
 * [Diagrams](Diagrams)
 * [Competitors Performance](Competitors-Performance)
