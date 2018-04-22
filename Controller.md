@@ -50,7 +50,7 @@ Parameters
 
 Parameters
 
-* `{integer} id`: The id of the task
+* `{number} id`: The id of the task
 
 ***
 
@@ -58,7 +58,7 @@ Parameters
 
 Parameters
 
-* `{integer} id`: The id of the task
+* `{number} id`: The id of the task
 * `{string} title`: The title of the task
 
 ***
@@ -67,7 +67,7 @@ Parameters
 
 Parameters
 
-* `{integer} id`: The id of the task
+* `{number} id`: The id of the task
 
 ***
 
