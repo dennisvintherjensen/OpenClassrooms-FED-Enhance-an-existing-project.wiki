@@ -20,7 +20,7 @@ Arguments
 
 Returns
 
-* `{string}`: HTML String of an <li> element
+* `{string}`: HTML String of an `<li>` element
 
 ***
 
