@@ -15,7 +15,7 @@ It takes 6 seconds before the site is functional. This is in large due to the fo
   * 12 images
   * 8 JavaScripts
   * 3 stylesheets
-* Many resources being downloaded from same domain
+* Many resources being downloaded from same domain (most browsers allow for only 6 simultaneous connections when using HTTP1)
   * 12 images are being downloaded from todolistme.net
 * Render and parsing blocking resources being downloaded in head/body
   * Stylesheets in head
