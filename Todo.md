@@ -1,6 +1,6 @@
 # Description
 
-Initializes the application. After initialization the view method `setView` needs to be run with the document.location.hash as an argument.
+Initializes the application. After initialization the controller method `setView` needs to be run with the document.location.hash as an argument.
 
 # Properties
 
