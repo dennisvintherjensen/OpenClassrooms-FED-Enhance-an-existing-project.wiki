@@ -31,7 +31,7 @@ Properties
 
 Properties
 
-*`{function} callback`: The callback to fire upon retrieving data
+* `{function} callback`: The callback to fire upon retrieving data
 
 ***
 
