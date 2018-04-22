@@ -5,3 +5,4 @@
 * [Testing](Testing)
 * [Diagrams](Diagrams)
 * [Competitors Performance](Competitors-Performance)
+* [Own Performance](Own-Performance)
