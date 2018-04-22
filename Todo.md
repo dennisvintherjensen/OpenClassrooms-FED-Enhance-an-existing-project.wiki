@@ -1,0 +1,3 @@
+# Description
+
+Initializes the application
