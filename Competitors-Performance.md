@@ -46,19 +46,19 @@ These are scripts that are located mid-body which causes the HTML parser to stop
 
 These are ads and like buttons for social medias and should be moved to the end of the body or at least deferred.
 
-* show_ads.js
-* widgets.js (twitter)
-* all.js (facebook)
+* `show_ads.js`
+* `widgets.js` (twitter)
+* `all.js` (facebook)
 
 #### Avoid using document.write
 
-This is being used by show_ads.js from Google (which is ironic, because Google is also advocating not doing this).
+This is being used by `show_ads.js` from Google (which is ironic, because Google is also advocating not doing this).
 
 It may cause a long time spent parsing the HTML, because it changes dynamically.
 
 #### Use only minified scripts
 
-jquery-ui is included as a non-minified version.
+`jquery-ui` is included as a non-minified version.
 
 #### Bundle JavaScript files that are controlled by todolistme.net
 
@@ -66,9 +66,9 @@ This will avoid multiple server requests.
 
 After bundling, the file may be fetched as early as possible by preloading it using a link tag - this is code needed to actually use the todo list on the site.
 
-* lists.js
-* lib.js
-* javascript_e.js
+* `lists.js`
+* `lib.js`
+* `javascript_e.js`
 
 Preload example: `<link rel="preload" as="script" href="app.js" onload="launch()" />`
 
